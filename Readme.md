@@ -41,7 +41,7 @@ El proyecto debe usar:
 
 ## Clase principal de lógica
 
-Debe implementar la clase:
+Debe implementar la clase: 
 
 ```java
 ec.edu.taller.GestorIncidentes
